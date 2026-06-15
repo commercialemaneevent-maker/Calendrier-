@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Emane Event//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+
+BEGIN:VEVENT
+UID:claude-aurelia-20260905@emaneevent
+DTSTAMP:20260616T120000Z
+DTSTART:20260905T110000Z
+DTEND:20260905T220000Z
+SUMMARY:LE GRAND JOUR - CLAUDE & AURÉLIA
+LOCATION:Espace Emane Event, Abidjan
+DESCRIPTION:Nous serions ravis de vous compter parmi nos invités. N'hésitez pas à enregistrer la date pour ne pas la manquer.
+END:VEVENT
+
+END:VCALENDAR
